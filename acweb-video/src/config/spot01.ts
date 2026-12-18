@@ -100,7 +100,7 @@ export const SPOT01 = {
      * Scroll (scena 3): posizioni come frazione 0..1 dello scroll massimo,
      * distribuite uniformemente nella scena con pause morbide.
      */
-    scrollStops: [0, 0.3, 0.62, 1] as number[],
+    scrollStops: [0, 0.13, 0.31, 0.64, 1] as number[],
     /** Frazione (della durata scena) in cui lo scroll parte / finisce. */
     scrollWindow: [0.12, 0.92] as [number, number],
     /** Zoom del contenuto del sito dentro il monitor (1 = larghezza intera). */

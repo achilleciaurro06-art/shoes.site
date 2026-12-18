@@ -54,7 +54,7 @@ npm run site:capture -- https://esempio.it --cta ".btn-primary"
 Poi in `src/config/spot01.ts › site` imposta `mode: "capture"`. Il sito viene catturato full-page a 1280 px (con scroll preliminare per attivare lazy-load/animazioni d'ingresso) e inserito nella finestra browser stilizzata.
 Si controllano da `site`: `scrollStops` (sezioni mostrate), `scrollWindow` (quando parte/finisce lo scroll), `zoom`, `viewportWidth`, `displayUrl`, `cta` / `ctaMode` (`native` = anello attorno al pulsante reale, `overlay` = pulsante lime disegnato sopra).
 
-- `mode: "placeholder"` (attuale): sito fittizio "NORDA" in `src/site/PlaceholderSite.tsx`.
+- `mode: "placeholder"` (attuale): sito fittizio "NORDA" in `src/site/PlaceholderSite.tsx`, con un **diorama 3D** (`src/site/Diorama.tsx`): un'azienda vista dall'alto, come da drone, che ruota su se stessa in base allo scroll (angolo = `28 + scrollY·0.4`). È CSS 3D puro, quindi deterministico nel render.
 - `mode: "iframe"`: sito live (`npm run dev` del sito) per anteprima in Studio. Non è sincronizzato ai frame: usarlo solo per l'anteprima, **non per il render finale**.
 - Limite noto: la modalità `capture` mostra un'immagine statica scrollata, quindi le animazioni *interne* al sito non si muovono. Per mostrarle servirebbe una registrazione video dello scroll (non implementata).
 

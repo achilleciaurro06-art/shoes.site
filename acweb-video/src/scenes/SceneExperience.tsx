@@ -69,7 +69,7 @@ export const SceneExperience: React.FC = () => {
           chrome={<AddressPill height={54} left={<IconLock size={22} />}>{SPOT01.site.displayUrl}</AddressPill>}
         />
       </div>
-      <Chip x={760} y={1010} label="VELOCE" icon={<IconBolt size={34} />} from={70} phase={0} />
+      <Chip x={34} y={1010} label="VELOCE" icon={<IconBolt size={34} />} from={70} phase={0} />
       <Chip x={34} y={1180} label="MOBILE" icon={<IconUser size={34} color={COLORS.white} />} from={104} phase={30} dark />
       <Chip x={700} y={1420} label="SEO" icon={<IconSearch size={32} color={COLORS.ink} />} from={138} phase={60} />
     </AbsoluteFill>
