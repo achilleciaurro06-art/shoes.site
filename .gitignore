@@ -1,3 +1,10 @@
 node_modules
 .DS_Store
 __pycache__/
+
+# Segreti: chiavi API e variabili d'ambiente non vanno mai su GitHub
+.env
+.env.*
+!.env.example
+*.pem
+.vercel
